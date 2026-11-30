@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
-| Last Scraped | 2026-11-28 |
+| Last Scraped | 2026-11-30 |
 
 ## Current Job Listings (93)
 
-_Generated: 2026-11-28T15:19:13.102Z_
+_Generated: 2026-11-30T18:51:36.824Z_
 
 ### Working Student in Sales Planning
 
