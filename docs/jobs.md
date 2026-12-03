@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
-| Last Scraped | 2026-12-02 |
+| Last Scraped | 2026-12-03 |
 
-## Current Job Listings (93)
+## Current Job Listings (92)
 
-_Generated: 2026-12-02T01:50:37.349Z_
+_Generated: 2026-12-03T06:46:46.415Z_
 
 ### Working Student in Sales Planning
 
@@ -342,14 +342,6 @@ _Generated: 2026-12-02T01:50:37.349Z_
 - **Work Mode:** hybrid
 - **Location:** Timișoara
 - **Tags:** financial-services, accounting/auditing
-- **Status:** scraped
-
-### Data Engineer
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000159596465-data-engineer](https://jobs.smartrecruiters.com/BoschGroup/744000159596465-data-engineer)
-- **Work Mode:** remote
-- **Location:** Timișoara
-- **Tags:** information-technology-and-services, information-technology
 - **Status:** scraped
 
 ### Project Manager Officer
