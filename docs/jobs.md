@@ -7,14 +7,86 @@
 | CIF | 5541546 |
 | Brand | Robert Bosch |
 | Status | activ |
-| Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
+| Location | București |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
-| Last Scraped | 2026-12-03 |
+| Last Scraped | 2026-12-04 |
 
-## Current Job Listings (92)
+## Current Job Listings (97)
 
-_Generated: 2026-12-03T06:46:46.415Z_
+_Generated: 2026-12-04T14:35:34.205Z_
+
+### Working Student - Data Integration Analyst
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165189311-working-student-data-integration-analyst](https://jobs.smartrecruiters.com/BoschGroup/744000165189311-working-student-data-integration-analyst)
+- **Work Mode:** on-site
+- **Location:** Timișoara
+- **Tags:** financial-services, training
+- **Status:** scraped
+
+### Working Student in Planning Team
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165187141-working-student-in-planning-team](https://jobs.smartrecruiters.com/BoschGroup/744000165187141-working-student-in-planning-team)
+- **Work Mode:** on-site
+- **Location:** România
+- **Tags:** automotive, manufacturing
+- **Status:** scraped
+
+### Working Student - Operations Master Data
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165066730-working-student-operations-master-data](https://jobs.smartrecruiters.com/BoschGroup/744000165066730-working-student-operations-master-data)
+- **Work Mode:** hybrid
+- **Location:** Timișoara
+- **Tags:** financial-services, training
+- **Status:** scraped
+
+### Working Student for Health Safety and Environment
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165043534-working-student-for-health-safety-and-environment](https://jobs.smartrecruiters.com/BoschGroup/744000165043534-working-student-for-health-safety-and-environment)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca
+- **Tags:** automotive, administrative
+- **Status:** scraped
+
+### Logistics Planning Team Manager
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165014576-logistics-planning-team-manager](https://jobs.smartrecruiters.com/BoschGroup/744000165014576-logistics-planning-team-manager)
+- **Work Mode:** on-site
+- **Location:** România
+- **Tags:** mechanical-industrial-engineering, supply-chain
+- **Status:** scraped
+
+### Working Student in Logistics Automation Projects
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165013774-working-student-in-logistics-automation-projects](https://jobs.smartrecruiters.com/BoschGroup/744000165013774-working-student-in-logistics-automation-projects)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** automotive, supply-chain
+- **Status:** scraped
+
+### Data Engineer
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165000670-data-engineer](https://jobs.smartrecruiters.com/BoschGroup/744000165000670-data-engineer)
+- **Work Mode:** remote
+- **Location:** Timișoara
+- **Tags:** information-technology-and-services, information-technology
+- **Status:** scraped
+
+### Corporate Communication and PR Specialist
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000164990489-corporate-communication-and-pr-specialist](https://jobs.smartrecruiters.com/BoschGroup/744000164990489-corporate-communication-and-pr-specialist)
+- **Work Mode:** hybrid
+- **Location:** București
+- **Tags:** mechanical-industrial-engineering, marketing
+- **Status:** scraped
+
+### Working Student - Operations Support
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000164971924-working-student-operations-support](https://jobs.smartrecruiters.com/BoschGroup/744000164971924-working-student-operations-support)
+- **Work Mode:** hybrid
+- **Location:** Timișoara
+- **Tags:** financial-services, business-development
+- **Status:** scraped
 
 ### Working Student in Sales Planning
 
@@ -22,14 +94,6 @@ _Generated: 2026-12-03T06:46:46.415Z_
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
 - **Tags:** automotive, sales
-- **Status:** scraped
-
-### Logistics Planning Team Manager
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000163973229-logistics-planning-team-manager](https://jobs.smartrecruiters.com/BoschGroup/744000163973229-logistics-planning-team-manager)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** mechanical-industrial-engineering, supply-chain
 - **Status:** scraped
 
 ### Purchasing Project Manager
@@ -102,14 +166,6 @@ _Generated: 2026-12-03T06:46:46.415Z_
 - **Work Mode:** hybrid
 - **Location:** Timișoara
 - **Tags:** information-technology-and-services, administrative
-- **Status:** scraped
-
-### Security Officer 
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000163168454-security-officer](https://jobs.smartrecruiters.com/BoschGroup/744000163168454-security-officer)
-- **Work Mode:** remote
-- **Location:** Timișoara
-- **Tags:** information-technology-and-services, consulting
 - **Status:** scraped
 
 ### Electronics Hardware Design Engineer
@@ -278,14 +334,6 @@ _Generated: 2026-12-03T06:46:46.415Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** automotive, quality-assurance
-- **Status:** scraped
-
-### Working Student Digitalization for Logistics
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000160547899-working-student-digitalization-for-logistics](https://jobs.smartrecruiters.com/BoschGroup/744000160547899-working-student-digitalization-for-logistics)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** mechanical-industrial-engineering, supply-chain
 - **Status:** scraped
 
 ### SAP O2C Functional Consultant
@@ -558,14 +606,6 @@ _Generated: 2026-12-03T06:46:46.415Z_
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
 - **Tags:** automotive, information-technology
-- **Status:** scraped
-
-### Supplier Quality Engineer
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000154603489-supplier-quality-engineer](https://jobs.smartrecruiters.com/BoschGroup/744000154603489-supplier-quality-engineer)
-- **Work Mode:** hybrid
-- **Location:** Timișoara
-- **Tags:** financial-services, engineering
 - **Status:** scraped
 
 ### Working Student Spare Parts Planning
