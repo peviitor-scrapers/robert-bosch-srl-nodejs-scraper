@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
-| Last Scraped | 2026-12-05 |
+| Last Scraped | 2026-12-06 |
 
 ## Current Job Listings (97)
 
-_Generated: 2026-12-05T15:26:02.788Z_
+_Generated: 2026-12-06T15:28:18.526Z_
 
 ### Working Student - Data Integration Analyst
 
