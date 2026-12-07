@@ -10,11 +10,27 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
-| Last Scraped | 2026-12-06 |
+| Last Scraped | 2026-12-07 |
 
-## Current Job Listings (97)
+## Current Job Listings (98)
 
-_Generated: 2026-12-06T15:28:18.526Z_
+_Generated: 2026-12-07T18:55:16.754Z_
+
+### Mid-Level Embedded Software Engineer – ADAS Functions Realization for Driving
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165755719-mid-level-embedded-software-engineer-adas-functions-realization-for-driving](https://jobs.smartrecruiters.com/BoschGroup/744000165755719-mid-level-embedded-software-engineer-adas-functions-realization-for-driving)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca
+- **Tags:** information-technology-and-services, information-technology
+- **Status:** scraped
+
+### Working student- Financial Controlling
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165697940-working-student-financial-controlling](https://jobs.smartrecruiters.com/BoschGroup/744000165697940-working-student-financial-controlling)
+- **Work Mode:** hybrid
+- **Location:** Timișoara
+- **Tags:** financial-services, finance
+- **Status:** scraped
 
 ### Working Student - Data Integration Analyst
 
@@ -550,14 +566,6 @@ _Generated: 2026-12-06T15:28:18.526Z_
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
 - **Tags:** automotive, information-technology
-- **Status:** scraped
-
-### Technical Project Manager 
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000155752229-technical-project-manager](https://jobs.smartrecruiters.com/BoschGroup/744000155752229-technical-project-manager)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca
-- **Tags:** mechanical-industrial-engineering, project-management
 - **Status:** scraped
 
 ### Working Student - Controlling area
