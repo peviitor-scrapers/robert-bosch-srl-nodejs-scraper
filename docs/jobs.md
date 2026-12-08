@@ -10,18 +10,26 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
-| Last Scraped | 2026-12-07 |
+| Last Scraped | 2026-12-08 |
 
-## Current Job Listings (98)
+## Current Job Listings (96)
 
-_Generated: 2026-12-07T18:55:16.754Z_
+_Generated: 2026-12-08T17:57:59.116Z_
 
-### Mid-Level Embedded Software Engineer – ADAS Functions Realization for Driving
+### Working Student Data Management & Reporting
 
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165755719-mid-level-embedded-software-engineer-adas-functions-realization-for-driving](https://jobs.smartrecruiters.com/BoschGroup/744000165755719-mid-level-embedded-software-engineer-adas-functions-realization-for-driving)
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165990035-working-student-data-management-reporting](https://jobs.smartrecruiters.com/BoschGroup/744000165990035-working-student-data-management-reporting)
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
-- **Tags:** information-technology-and-services, information-technology
+- **Tags:** automotive, sales
+- **Status:** scraped
+
+### Manufacturing Technician
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165930119-manufacturing-technician](https://jobs.smartrecruiters.com/BoschGroup/744000165930119-manufacturing-technician)
+- **Work Mode:** on-site
+- **Location:** România
+- **Tags:** automotive, manufacturing
 - **Status:** scraped
 
 ### Working student- Financial Controlling
@@ -528,14 +536,6 @@ _Generated: 2026-12-07T18:55:16.754Z_
 - **Tags:** computer-and-network-security, information-technology
 - **Status:** scraped
 
-### Embedded Software Engineer – ADAS Functions Realization for Driving
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000156518857-embedded-software-engineer-adas-functions-realization-for-driving](https://jobs.smartrecruiters.com/BoschGroup/744000156518857-embedded-software-engineer-adas-functions-realization-for-driving)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca
-- **Tags:** information-technology-and-services, information-technology
-- **Status:** scraped
-
 ### Working Student in Manufacturing Engineering Support
 
 - **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000156335389-working-student-in-manufacturing-engineering-support](https://jobs.smartrecruiters.com/BoschGroup/744000156335389-working-student-in-manufacturing-engineering-support)
@@ -550,14 +550,6 @@ _Generated: 2026-12-07T18:55:16.754Z_
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
 - **Tags:** mechanical-industrial-engineering, engineering
-- **Status:** scraped
-
-### SAP Dangerous Good Management Consultant
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000155934529-sap-dangerous-good-management-consultant](https://jobs.smartrecruiters.com/BoschGroup/744000155934529-sap-dangerous-good-management-consultant)
-- **Work Mode:** remote
-- **Location:** Timișoara
-- **Tags:** information-technology-and-services, consulting
 - **Status:** scraped
 
 ### Senior Cloud Engineer
@@ -670,14 +662,6 @@ _Generated: 2026-12-07T18:55:16.754Z_
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
 - **Tags:** automotive, engineering
-- **Status:** scraped
-
-### SAP Cutover Manager
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000151302709-sap-cutover-manager](https://jobs.smartrecruiters.com/BoschGroup/744000151302709-sap-cutover-manager)
-- **Work Mode:** remote
-- **Location:** Timișoara
-- **Tags:** information-technology-and-services, consulting
 - **Status:** scraped
 
 ### Software Quality Engineer Senior
