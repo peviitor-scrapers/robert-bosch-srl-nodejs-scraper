@@ -10,11 +10,19 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
-| Last Scraped | 2026-12-08 |
+| Last Scraped | 2026-12-09 |
 
-## Current Job Listings (96)
+## Current Job Listings (95)
 
-_Generated: 2026-12-08T17:57:59.116Z_
+_Generated: 2026-12-09T20:23:17.472Z_
+
+### Junior Electrical Engineer
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000166248800-junior-electrical-engineer](https://jobs.smartrecruiters.com/BoschGroup/744000166248800-junior-electrical-engineer)
+- **Work Mode:** on-site
+- **Location:** România
+- **Tags:** mechanical-industrial-engineering, engineering
+- **Status:** scraped
 
 ### Working Student Data Management & Reporting
 
@@ -456,14 +464,6 @@ _Generated: 2026-12-08T17:57:59.116Z_
 - **Tags:** automotive, production
 - **Status:** scraped
 
-### Working Student - Accounts Payable
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000158690999-working-student-accounts-payable](https://jobs.smartrecruiters.com/BoschGroup/744000158690999-working-student-accounts-payable)
-- **Work Mode:** hybrid
-- **Location:** Timișoara
-- **Tags:** financial-services, accounting/auditing
-- **Status:** scraped
-
 ### Working Student - Purchasing
 
 - **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000158683677-working-student-purchasing](https://jobs.smartrecruiters.com/BoschGroup/744000158683677-working-student-purchasing)
@@ -750,14 +750,6 @@ _Generated: 2026-12-08T17:57:59.116Z_
 - **Work Mode:** on-site
 - **Location:** România
 - **Tags:** mechanical-industrial-engineering, engineering
-- **Status:** scraped
-
-### AI Solution Architect
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000143077409-ai-solution-architect](https://jobs.smartrecruiters.com/BoschGroup/744000143077409-ai-solution-architect)
-- **Work Mode:** on-site
-- **Location:** România
-- **Tags:** automotive, information-technology
 - **Status:** scraped
 
 ### DevOps Engineer Senior
