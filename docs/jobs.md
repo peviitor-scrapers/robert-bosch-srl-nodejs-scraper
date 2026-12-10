@@ -10,11 +10,19 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
-| Last Scraped | 2026-12-09 |
+| Last Scraped | 2026-12-10 |
 
-## Current Job Listings (95)
+## Current Job Listings (91)
 
-_Generated: 2026-12-09T20:23:17.472Z_
+_Generated: 2026-12-10T22:15:46.696Z_
+
+### HSE Engineer
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000166448413-hse-engineer](https://jobs.smartrecruiters.com/BoschGroup/744000166448413-hse-engineer)
+- **Work Mode:** on-site
+- **Location:** România
+- **Tags:** automotive, manufacturing
+- **Status:** scraped
 
 ### Junior Electrical Engineer
 
@@ -328,14 +336,6 @@ _Generated: 2026-12-09T20:23:17.472Z_
 - **Tags:** mechanical-industrial-engineering, engineering
 - **Status:** scraped
 
-### Full-Stack Developer Senior
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000161229649-full-stack-developer-senior](https://jobs.smartrecruiters.com/BoschGroup/744000161229649-full-stack-developer-senior)
-- **Work Mode:** remote
-- **Location:** Timișoara
-- **Tags:** information-technology-and-services, information-technology
-- **Status:** scraped
-
 ### DevOps Team Leader
 
 - **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000160898681-devops-team-leader](https://jobs.smartrecruiters.com/BoschGroup/744000160898681-devops-team-leader)
@@ -528,14 +528,6 @@ _Generated: 2026-12-09T20:23:17.472Z_
 - **Tags:** automotive, finance
 - **Status:** scraped
 
-###  IT Help Desk Consultant 1st level with German 
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000156804059-it-help-desk-consultant-1st-level-with-german](https://jobs.smartrecruiters.com/BoschGroup/744000156804059-it-help-desk-consultant-1st-level-with-german)
-- **Work Mode:** on-site
-- **Location:** Timișoara
-- **Tags:** computer-and-network-security, information-technology
-- **Status:** scraped
-
 ### Working Student in Manufacturing Engineering Support
 
 - **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000156335389-working-student-in-manufacturing-engineering-support](https://jobs.smartrecruiters.com/BoschGroup/744000156335389-working-student-in-manufacturing-engineering-support)
@@ -574,14 +566,6 @@ _Generated: 2026-12-09T20:23:17.472Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** mechanical-industrial-engineering, accounting/auditing
-- **Status:** scraped
-
-### Electrical Engineer
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000155439129-electrical-engineer](https://jobs.smartrecruiters.com/BoschGroup/744000155439129-electrical-engineer)
-- **Work Mode:** on-site
-- **Location:** România
-- **Tags:** mechanical-industrial-engineering, engineering
 - **Status:** scraped
 
 ### Mecanic
@@ -704,28 +688,12 @@ _Generated: 2026-12-09T20:23:17.472Z_
 - **Tags:** computer-software, information-technology
 - **Status:** scraped
 
-### Senior Mechatronic Design Engineer – Semiconductor Automation
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000148739699-senior-mechatronic-design-engineer-semiconductor-automation](https://jobs.smartrecruiters.com/BoschGroup/744000148739699-senior-mechatronic-design-engineer-semiconductor-automation)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** mechanical-industrial-engineering, engineering
-- **Status:** scraped
-
 ### Working Student Industrial Engineering 
 
 - **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000147955469-working-student-industrial-engineering](https://jobs.smartrecruiters.com/BoschGroup/744000147955469-working-student-industrial-engineering)
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** automotive, engineering
-- **Status:** scraped
-
-### Senior Product Design Engineer 
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000145984779-senior-product-design-engineer](https://jobs.smartrecruiters.com/BoschGroup/744000145984779-senior-product-design-engineer)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** mechanical-industrial-engineering, engineering
 - **Status:** scraped
 
 ### Working Student for Transport & Cleaning
