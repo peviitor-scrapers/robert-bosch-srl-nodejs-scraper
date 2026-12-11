@@ -10,11 +10,35 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
-| Last Scraped | 2026-12-10 |
+| Last Scraped | 2026-12-11 |
 
-## Current Job Listings (91)
+## Current Job Listings (93)
 
-_Generated: 2026-12-10T22:15:46.696Z_
+_Generated: 2026-12-11T23:08:39.408Z_
+
+### Logistics Planner
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000166695680-logistics-planner](https://jobs.smartrecruiters.com/BoschGroup/744000166695680-logistics-planner)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** automotive, supply-chain
+- **Status:** scraped
+
+### Lead Embedded Software Engineer
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000166586579-lead-embedded-software-engineer](https://jobs.smartrecruiters.com/BoschGroup/744000166586579-lead-embedded-software-engineer)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca
+- **Tags:** information-technology-and-services, information-technology
+- **Status:** scraped
+
+### Lead Embedded Deep Learning Engineer
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000166586099-lead-embedded-deep-learning-engineer](https://jobs.smartrecruiters.com/BoschGroup/744000166586099-lead-embedded-deep-learning-engineer)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca
+- **Tags:** information-technology-and-services, information-technology
+- **Status:** scraped
 
 ### HSE Engineer
 
@@ -246,14 +270,6 @@ _Generated: 2026-12-10T22:15:46.696Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** automotive, finance
-- **Status:** scraped
-
-### Working Student - Production Maintenance
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000162476972-working-student-production-maintenance](https://jobs.smartrecruiters.com/BoschGroup/744000162476972-working-student-production-maintenance)
-- **Work Mode:** on-site
-- **Location:** România
-- **Tags:** automotive, production
 - **Status:** scraped
 
 ### Working Student - Manufacturing Operations
