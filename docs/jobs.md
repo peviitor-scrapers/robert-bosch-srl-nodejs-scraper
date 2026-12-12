@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
-| Last Scraped | 2026-12-11 |
+| Last Scraped | 2026-12-12 |
 
 ## Current Job Listings (93)
 
-_Generated: 2026-12-11T23:08:39.408Z_
+_Generated: 2026-12-12T21:54:02.618Z_
 
 ### Logistics Planner
 
