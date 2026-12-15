@@ -10,11 +10,43 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
-| Last Scraped | 2026-12-13 |
+| Last Scraped | 2026-12-15 |
 
 ## Current Job Listings (93)
 
-_Generated: 2026-12-13T21:11:02.904Z_
+_Generated: 2026-12-15T01:10:47.769Z_
+
+### Logistics Forecast Planner
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000166945769-logistics-forecast-planner](https://jobs.smartrecruiters.com/BoschGroup/744000166945769-logistics-forecast-planner)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** automotive, supply-chain
+- **Status:** scraped
+
+###  S/4HANA Key User Application with German 
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000166903315-s4hana-key-user-application-with-german](https://jobs.smartrecruiters.com/BoschGroup/744000166903315-s4hana-key-user-application-with-german)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** automotive, business-development
+- **Status:** scraped
+
+### AI Solution Designer
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000166880989-ai-solution-designer](https://jobs.smartrecruiters.com/BoschGroup/744000166880989-ai-solution-designer)
+- **Work Mode:** hybrid
+- **Location:** Timișoara
+- **Tags:** financial-services, design
+- **Status:** scraped
+
+### Senior Fullstack Developer
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000166878610-senior-fullstack-developer](https://jobs.smartrecruiters.com/BoschGroup/744000166878610-senior-fullstack-developer)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca
+- **Tags:** information-technology-and-services, information-technology
+- **Status:** scraped
 
 ### Logistics Planner
 
@@ -110,14 +142,6 @@ _Generated: 2026-12-13T21:11:02.904Z_
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
 - **Tags:** automotive, administrative
-- **Status:** scraped
-
-### Logistics Planning Team Manager
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165014576-logistics-planning-team-manager](https://jobs.smartrecruiters.com/BoschGroup/744000165014576-logistics-planning-team-manager)
-- **Work Mode:** on-site
-- **Location:** România
-- **Tags:** mechanical-industrial-engineering, supply-chain
 - **Status:** scraped
 
 ### Working Student in Logistics Automation Projects
@@ -632,22 +656,6 @@ _Generated: 2026-12-13T21:11:02.904Z_
 - **Tags:** mechanical-industrial-engineering, manufacturing
 - **Status:** scraped
 
-### Data Governance Senior
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000153713589-data-governance-senior](https://jobs.smartrecruiters.com/BoschGroup/744000153713589-data-governance-senior)
-- **Work Mode:** hybrid
-- **Location:** Timișoara
-- **Tags:** information-technology-and-services, information-technology
-- **Status:** scraped
-
-### Scholarship in AI for Master Students
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000153669499-scholarship-in-ai-for-master-students](https://jobs.smartrecruiters.com/BoschGroup/744000153669499-scholarship-in-ai-for-master-students)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca
-- **Tags:** automotive, information-technology
-- **Status:** scraped
-
 ### Automation & Robotics Engineer
 
 - **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000153523769-automation-robotics-engineer](https://jobs.smartrecruiters.com/BoschGroup/744000153523769-automation-robotics-engineer)
@@ -718,14 +726,6 @@ _Generated: 2026-12-13T21:11:02.904Z_
 - **Work Mode:** on-site
 - **Location:** România
 - **Tags:** automotive, customer-service
-- **Status:** scraped
-
-###  S/4HANA Key User Application with German 
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000143803918-s4hana-key-user-application-with-german](https://jobs.smartrecruiters.com/BoschGroup/744000143803918-s4hana-key-user-application-with-german)
-- **Work Mode:** on-site
-- **Location:** România
-- **Tags:** automotive, business-development
 - **Status:** scraped
 
 ### Working Student Mechanical Field
