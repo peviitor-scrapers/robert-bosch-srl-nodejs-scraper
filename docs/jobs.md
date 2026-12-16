@@ -7,14 +7,46 @@
 | CIF | 5541546 |
 | Brand | Robert Bosch |
 | Status | activ |
-| Location | București |
+| Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
 | Last Scraped | 2026-12-16 |
 
-## Current Job Listings (93)
+## Current Job Listings (95)
 
-_Generated: 2026-12-16T02:07:06.564Z_
+_Generated: 2026-12-16T16:56:27.677Z_
+
+### Senior Fullstack (Java) Developer
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000167451479-senior-fullstack-java-developer](https://jobs.smartrecruiters.com/BoschGroup/744000167451479-senior-fullstack-java-developer)
+- **Work Mode:** hybrid
+- **Location:** Timișoara
+- **Tags:** financial-services, business-development
+- **Status:** scraped
+
+### Fullstack (Java) Developer
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000167449729-fullstack-java-developer](https://jobs.smartrecruiters.com/BoschGroup/744000167449729-fullstack-java-developer)
+- **Work Mode:** hybrid
+- **Location:** Timișoara
+- **Tags:** financial-services, business-development
+- **Status:** scraped
+
+### Treasury Operations - Corporate Finance
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000167412528-treasury-operations-corporate-finance](https://jobs.smartrecruiters.com/BoschGroup/744000167412528-treasury-operations-corporate-finance)
+- **Work Mode:** hybrid
+- **Location:** Timișoara
+- **Tags:** financial-services, accounting/auditing
+- **Status:** scraped
+
+### Project Management Support
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000167376036-project-management-support](https://jobs.smartrecruiters.com/BoschGroup/744000167376036-project-management-support)
+- **Work Mode:** hybrid
+- **Location:** Timișoara
+- **Tags:** information-technology-and-services, project-management
+- **Status:** scraped
 
 ### Logistics Planner
 
@@ -150,14 +182,6 @@ _Generated: 2026-12-16T02:07:06.564Z_
 - **Work Mode:** hybrid
 - **Location:** Timișoara
 - **Tags:** financial-services, training
-- **Status:** scraped
-
-### Working Student in Logistics Automation Projects
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165013774-working-student-in-logistics-automation-projects](https://jobs.smartrecruiters.com/BoschGroup/744000165013774-working-student-in-logistics-automation-projects)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** automotive, supply-chain
 - **Status:** scraped
 
 ### Data Engineer
@@ -614,14 +638,6 @@ _Generated: 2026-12-16T02:07:06.564Z_
 - **Work Mode:** on-site
 - **Location:** România
 - **Tags:** mechanical-industrial-engineering, production
-- **Status:** scraped
-
-### Tech Lead
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000155196029-tech-lead](https://jobs.smartrecruiters.com/BoschGroup/744000155196029-tech-lead)
-- **Work Mode:** hybrid
-- **Location:** Timișoara
-- **Tags:** information-technology-and-services, information-technology
 - **Status:** scraped
 
 ### Senior Data Engineer for Connected Services
