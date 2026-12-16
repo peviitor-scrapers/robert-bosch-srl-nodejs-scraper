@@ -7,14 +7,46 @@
 | CIF | 5541546 |
 | Brand | Robert Bosch |
 | Status | activ |
-| Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
+| Location | București |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
-| Last Scraped | 2026-12-15 |
+| Last Scraped | 2026-12-16 |
 
 ## Current Job Listings (93)
 
-_Generated: 2026-12-15T01:10:47.769Z_
+_Generated: 2026-12-16T02:07:06.564Z_
+
+### Logistics Planner
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000167211354-logistics-planner](https://jobs.smartrecruiters.com/BoschGroup/744000167211354-logistics-planner)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** automotive, supply-chain
+- **Status:** scraped
+
+### SAP MDM Project Lead 
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000167101399-sap-mdm-project-lead](https://jobs.smartrecruiters.com/BoschGroup/744000167101399-sap-mdm-project-lead)
+- **Work Mode:** remote
+- **Location:** Timișoara
+- **Tags:** information-technology-and-services, consulting
+- **Status:** scraped
+
+### SAP MDM Business Partner Consultant 
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000167099776-sap-mdm-business-partner-consultant](https://jobs.smartrecruiters.com/BoschGroup/744000167099776-sap-mdm-business-partner-consultant)
+- **Work Mode:** remote
+- **Location:** Timișoara
+- **Tags:** information-technology-and-services, consulting
+- **Status:** scraped
+
+### Working Student
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000167098589-working-student](https://jobs.smartrecruiters.com/BoschGroup/744000167098589-working-student)
+- **Work Mode:** hybrid
+- **Location:** Timișoara
+- **Tags:** public-relations, public-relations
+- **Status:** scraped
 
 ### Logistics Forecast Planner
 
@@ -46,14 +78,6 @@ _Generated: 2026-12-15T01:10:47.769Z_
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
 - **Tags:** information-technology-and-services, information-technology
-- **Status:** scraped
-
-### Logistics Planner
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000166695680-logistics-planner](https://jobs.smartrecruiters.com/BoschGroup/744000166695680-logistics-planner)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** automotive, supply-chain
 - **Status:** scraped
 
 ### Lead Embedded Software Engineer
@@ -104,14 +128,6 @@ _Generated: 2026-12-15T01:10:47.769Z_
 - **Tags:** automotive, manufacturing
 - **Status:** scraped
 
-### Working student- Financial Controlling
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165697940-working-student-financial-controlling](https://jobs.smartrecruiters.com/BoschGroup/744000165697940-working-student-financial-controlling)
-- **Work Mode:** hybrid
-- **Location:** Timișoara
-- **Tags:** financial-services, finance
-- **Status:** scraped
-
 ### Working Student - Data Integration Analyst
 
 - **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165189311-working-student-data-integration-analyst](https://jobs.smartrecruiters.com/BoschGroup/744000165189311-working-student-data-integration-analyst)
@@ -134,14 +150,6 @@ _Generated: 2026-12-15T01:10:47.769Z_
 - **Work Mode:** hybrid
 - **Location:** Timișoara
 - **Tags:** financial-services, training
-- **Status:** scraped
-
-### Working Student for Health Safety and Environment
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165043534-working-student-for-health-safety-and-environment](https://jobs.smartrecruiters.com/BoschGroup/744000165043534-working-student-for-health-safety-and-environment)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca
-- **Tags:** automotive, administrative
 - **Status:** scraped
 
 ### Working Student in Logistics Automation Projects
@@ -246,14 +254,6 @@ _Generated: 2026-12-15T01:10:47.769Z_
 - **Work Mode:** remote
 - **Location:** Timișoara
 - **Tags:** computer-software, information-technology
-- **Status:** scraped
-
-### Reporting Specialist
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000163168802-reporting-specialist](https://jobs.smartrecruiters.com/BoschGroup/744000163168802-reporting-specialist)
-- **Work Mode:** hybrid
-- **Location:** Timișoara
-- **Tags:** information-technology-and-services, administrative
 - **Status:** scraped
 
 ### Electronics Hardware Design Engineer
