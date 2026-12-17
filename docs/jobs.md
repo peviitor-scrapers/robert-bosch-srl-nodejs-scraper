@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
-| Last Scraped | 2026-12-16 |
+| Last Scraped | 2026-12-17 |
 
-## Current Job Listings (95)
+## Current Job Listings (94)
 
-_Generated: 2026-12-16T16:56:27.677Z_
+_Generated: 2026-12-17T12:43:12.156Z_
 
 ### Senior Fullstack (Java) Developer
 
@@ -470,14 +470,6 @@ _Generated: 2026-12-16T16:56:27.677Z_
 - **Work Mode:** hybrid
 - **Location:** Timișoara
 - **Tags:** financial-services, accounting/auditing
-- **Status:** scraped
-
-### Customer Support Representative with German
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000160129644-customer-support-representative-with-german](https://jobs.smartrecruiters.com/BoschGroup/744000160129644-customer-support-representative-with-german)
-- **Work Mode:** hybrid
-- **Location:** Timișoara
-- **Tags:** public-relations, customer-service
 - **Status:** scraped
 
 ### Working Student - Accounts Payable
