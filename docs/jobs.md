@@ -10,11 +10,35 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
-| Last Scraped | 2026-12-17 |
+| Last Scraped | 2026-12-18 |
 
-## Current Job Listings (94)
+## Current Job Listings (90)
 
-_Generated: 2026-12-17T12:43:12.156Z_
+_Generated: 2026-12-18T12:21:19.341Z_
+
+### Software Engineer AI & Full-Stack Senior 
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000167869290-software-engineer-ai-full-stack-senior](https://jobs.smartrecruiters.com/BoschGroup/744000167869290-software-engineer-ai-full-stack-senior)
+- **Work Mode:** remote
+- **Location:** Timișoara
+- **Tags:** information-technology-and-services, information-technology
+- **Status:** scraped
+
+### Working Student Digital Support
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000167682229-working-student-digital-support](https://jobs.smartrecruiters.com/BoschGroup/744000167682229-working-student-digital-support)
+- **Work Mode:** hybrid
+- **Location:** București
+- **Tags:** mechanical-industrial-engineering, information-technology
+- **Status:** scraped
+
+### Working Student - General Ledger with German
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000167678800-working-student-general-ledger-with-german](https://jobs.smartrecruiters.com/BoschGroup/744000167678800-working-student-general-ledger-with-german)
+- **Work Mode:** hybrid
+- **Location:** Timișoara
+- **Tags:** financial-services, accounting/auditing
+- **Status:** scraped
 
 ### Senior Fullstack (Java) Developer
 
@@ -46,14 +70,6 @@ _Generated: 2026-12-17T12:43:12.156Z_
 - **Work Mode:** hybrid
 - **Location:** Timișoara
 - **Tags:** information-technology-and-services, project-management
-- **Status:** scraped
-
-### Logistics Planner
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000167211354-logistics-planner](https://jobs.smartrecruiters.com/BoschGroup/744000167211354-logistics-planner)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** automotive, supply-chain
 - **Status:** scraped
 
 ### SAP MDM Project Lead 
@@ -176,14 +192,6 @@ _Generated: 2026-12-17T12:43:12.156Z_
 - **Tags:** automotive, manufacturing
 - **Status:** scraped
 
-### Working Student - Operations Master Data
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165066730-working-student-operations-master-data](https://jobs.smartrecruiters.com/BoschGroup/744000165066730-working-student-operations-master-data)
-- **Work Mode:** hybrid
-- **Location:** Timișoara
-- **Tags:** financial-services, training
-- **Status:** scraped
-
 ### Data Engineer
 
 - **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165000670-data-engineer](https://jobs.smartrecruiters.com/BoschGroup/744000165000670-data-engineer)
@@ -238,14 +246,6 @@ _Generated: 2026-12-17T12:43:12.156Z_
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
 - **Tags:** automotive, sales
-- **Status:** scraped
-
-### Working Student - Paralegal
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000163692859-working-student-paralegal](https://jobs.smartrecruiters.com/BoschGroup/744000163692859-working-student-paralegal)
-- **Work Mode:** hybrid
-- **Location:** București
-- **Tags:** mechanical-industrial-engineering, legal
 - **Status:** scraped
 
 ### Junior Managers Program | Controlling Area Timisoara
@@ -352,14 +352,6 @@ _Generated: 2026-12-17T12:43:12.156Z_
 - **Tags:** financial-services, accounting/auditing
 - **Status:** scraped
 
-### Learning and Development Business Partner Senior 
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000162008147-learning-and-development-business-partner-senior](https://jobs.smartrecruiters.com/BoschGroup/744000162008147-learning-and-development-business-partner-senior)
-- **Work Mode:** on-site
-- **Location:** România
-- **Tags:** automotive, human-resources
-- **Status:** scraped
-
 ### Working Student -  S/4 Master Data Rollouts
 
 - **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000161771380-working-student-s4-master-data-rollouts](https://jobs.smartrecruiters.com/BoschGroup/744000161771380-working-student-s4-master-data-rollouts)
@@ -464,14 +456,6 @@ _Generated: 2026-12-17T12:43:12.156Z_
 - **Tags:** financial-services, accounting/auditing
 - **Status:** scraped
 
-### Working Student - Asset Accountant with German
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000160130880-working-student-asset-accountant-with-german](https://jobs.smartrecruiters.com/BoschGroup/744000160130880-working-student-asset-accountant-with-german)
-- **Work Mode:** hybrid
-- **Location:** Timișoara
-- **Tags:** financial-services, accounting/auditing
-- **Status:** scraped
-
 ### Working Student - Accounts Payable
 
 - **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000160124353-working-student-accounts-payable](https://jobs.smartrecruiters.com/BoschGroup/744000160124353-working-student-accounts-payable)
@@ -501,14 +485,6 @@ _Generated: 2026-12-17T12:43:12.156Z_
 - **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000159377359-azure-cloud-developer-with-python](https://jobs.smartrecruiters.com/BoschGroup/744000159377359-azure-cloud-developer-with-python)
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
-- **Tags:** information-technology-and-services, information-technology
-- **Status:** scraped
-
-### Cloud Engineer Senior
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000159341298-cloud-engineer-senior](https://jobs.smartrecruiters.com/BoschGroup/744000159341298-cloud-engineer-senior)
-- **Work Mode:** remote
-- **Location:** Timișoara
 - **Tags:** information-technology-and-services, information-technology
 - **Status:** scraped
 
@@ -598,14 +574,6 @@ _Generated: 2026-12-17T12:43:12.156Z_
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
 - **Tags:** mechanical-industrial-engineering, engineering
-- **Status:** scraped
-
-### Senior Cloud Engineer
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000155762465-senior-cloud-engineer](https://jobs.smartrecruiters.com/BoschGroup/744000155762465-senior-cloud-engineer)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca
-- **Tags:** automotive, information-technology
 - **Status:** scraped
 
 ### Working Student - Controlling area
