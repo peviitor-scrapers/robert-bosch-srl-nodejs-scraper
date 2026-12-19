@@ -10,11 +10,19 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
-| Last Scraped | 2026-12-18 |
+| Last Scraped | 2026-12-19 |
 
-## Current Job Listings (90)
+## Current Job Listings (89)
 
-_Generated: 2026-12-18T12:21:19.341Z_
+_Generated: 2026-12-19T11:45:15.759Z_
+
+### Calibration Engineer
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000167872759-calibration-engineer](https://jobs.smartrecruiters.com/BoschGroup/744000167872759-calibration-engineer)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca
+- **Tags:** mechanical-industrial-engineering, engineering
+- **Status:** scraped
 
 ### Software Engineer AI & Full-Stack Senior 
 
@@ -182,14 +190,6 @@ _Generated: 2026-12-18T12:21:19.341Z_
 - **Work Mode:** on-site
 - **Location:** Timișoara
 - **Tags:** financial-services, training
-- **Status:** scraped
-
-### Working Student in Planning Team
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165187141-working-student-in-planning-team](https://jobs.smartrecruiters.com/BoschGroup/744000165187141-working-student-in-planning-team)
-- **Work Mode:** on-site
-- **Location:** România
-- **Tags:** automotive, manufacturing
 - **Status:** scraped
 
 ### Data Engineer
@@ -390,14 +390,6 @@ _Generated: 2026-12-18T12:21:19.341Z_
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
 - **Tags:** mechanical-industrial-engineering, engineering
-- **Status:** scraped
-
-### DevOps Team Leader
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000160898681-devops-team-leader](https://jobs.smartrecruiters.com/BoschGroup/744000160898681-devops-team-leader)
-- **Work Mode:** hybrid
-- **Location:** Timișoara
-- **Tags:** information-technology-and-services, information-technology
 - **Status:** scraped
 
 ### Robot Programmer
