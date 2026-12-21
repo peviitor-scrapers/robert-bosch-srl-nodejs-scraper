@@ -10,11 +10,19 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
-| Last Scraped | 2026-12-20 |
+| Last Scraped | 2026-12-21 |
 
-## Current Job Listings (89)
+## Current Job Listings (83)
 
-_Generated: 2026-12-20T11:52:40.173Z_
+_Generated: 2026-12-21T14:45:12.837Z_
+
+### SAP P2S Rollout Consultant
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000168207018-sap-p2s-rollout-consultant](https://jobs.smartrecruiters.com/BoschGroup/744000168207018-sap-p2s-rollout-consultant)
+- **Work Mode:** remote
+- **Location:** Timișoara
+- **Tags:** information-technology-and-services, consulting
+- **Status:** scraped
 
 ### Calibration Engineer
 
@@ -160,22 +168,6 @@ _Generated: 2026-12-20T11:52:40.173Z_
 - **Tags:** automotive, manufacturing
 - **Status:** scraped
 
-### Junior Electrical Engineer
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000166248800-junior-electrical-engineer](https://jobs.smartrecruiters.com/BoschGroup/744000166248800-junior-electrical-engineer)
-- **Work Mode:** on-site
-- **Location:** România
-- **Tags:** mechanical-industrial-engineering, engineering
-- **Status:** scraped
-
-### Working Student Data Management & Reporting
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165990035-working-student-data-management-reporting](https://jobs.smartrecruiters.com/BoschGroup/744000165990035-working-student-data-management-reporting)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca
-- **Tags:** automotive, sales
-- **Status:** scraped
-
 ### Manufacturing Technician
 
 - **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165930119-manufacturing-technician](https://jobs.smartrecruiters.com/BoschGroup/744000165930119-manufacturing-technician)
@@ -214,14 +206,6 @@ _Generated: 2026-12-20T11:52:40.173Z_
 - **Work Mode:** hybrid
 - **Location:** Timișoara
 - **Tags:** financial-services, business-development
-- **Status:** scraped
-
-### Working Student in Sales Planning
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000164009949-working-student-in-sales-planning](https://jobs.smartrecruiters.com/BoschGroup/744000164009949-working-student-in-sales-planning)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca
-- **Tags:** automotive, sales
 - **Status:** scraped
 
 ### Purchasing Project Manager
@@ -278,14 +262,6 @@ _Generated: 2026-12-20T11:52:40.173Z_
 - **Work Mode:** remote
 - **Location:** Timișoara
 - **Tags:** computer-software, information-technology
-- **Status:** scraped
-
-### Electronics Hardware Design Engineer
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer](https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** automotive, engineering
 - **Status:** scraped
 
 ### Working Student – Technical Project Administration
@@ -368,14 +344,6 @@ _Generated: 2026-12-20T11:52:40.173Z_
 - **Tags:** information-technology-and-services, consulting
 - **Status:** scraped
 
-### Electronics Development Engineer
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000161446909-electronics-development-engineer](https://jobs.smartrecruiters.com/BoschGroup/744000161446909-electronics-development-engineer)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** automotive, engineering
-- **Status:** scraped
-
 ### Working student Deep Learning & Data Science  
 
 - **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000161437030-working-student-deep-learning-data-science](https://jobs.smartrecruiters.com/BoschGroup/744000161437030-working-student-deep-learning-data-science)
@@ -424,14 +392,6 @@ _Generated: 2026-12-20T11:52:40.173Z_
 - **Tags:** information-technology-and-services, consulting
 - **Status:** scraped
 
-### SAP P2S rollout consultant
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000160198265-sap-p2s-rollout-consultant](https://jobs.smartrecruiters.com/BoschGroup/744000160198265-sap-p2s-rollout-consultant)
-- **Work Mode:** remote
-- **Location:** Timișoara
-- **Tags:** information-technology-and-services, consulting
-- **Status:** scraped
-
 ### Manufacturing Technician 
 
 - **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000160151731-manufacturing-technician](https://jobs.smartrecruiters.com/BoschGroup/744000160151731-manufacturing-technician)
@@ -470,14 +430,6 @@ _Generated: 2026-12-20T11:52:40.173Z_
 - **Work Mode:** on-site
 - **Location:** România
 - **Tags:** automotive, manufacturing
-- **Status:** scraped
-
-### Azure Cloud Developer with Python
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000159377359-azure-cloud-developer-with-python](https://jobs.smartrecruiters.com/BoschGroup/744000159377359-azure-cloud-developer-with-python)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca
-- **Tags:** information-technology-and-services, information-technology
 - **Status:** scraped
 
 ### Working Student Support for Production
