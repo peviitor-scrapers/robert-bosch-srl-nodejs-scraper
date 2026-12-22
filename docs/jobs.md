@@ -7,18 +7,58 @@
 | CIF | 5541546 |
 | Brand | Robert Bosch |
 | Status | activ |
-| Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
+| Location | București |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
-| Last Scraped | 2026-12-21 |
+| Last Scraped | 2026-12-22 |
 
-## Current Job Listings (83)
+## Current Job Listings (81)
 
-_Generated: 2026-12-21T14:45:12.837Z_
+_Generated: 2026-12-22T13:46:07.904Z_
 
-### SAP P2S Rollout Consultant
+###  Team Leader 
 
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000168207018-sap-p2s-rollout-consultant](https://jobs.smartrecruiters.com/BoschGroup/744000168207018-sap-p2s-rollout-consultant)
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000168528780-team-leader](https://jobs.smartrecruiters.com/BoschGroup/744000168528780-team-leader)
+- **Work Mode:** hybrid
+- **Location:** Timișoara
+- **Tags:** information-technology-and-services, management
+- **Status:** scraped
+
+### Working Student - Design & Communication
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000168506840-working-student-design-communication](https://jobs.smartrecruiters.com/BoschGroup/744000168506840-working-student-design-communication)
+- **Work Mode:** on-site
+- **Location:** Timișoara
+- **Tags:** financial-services, design
+- **Status:** scraped
+
+### Senior Software Engineer – Test & Measurement Systems
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000168491509-senior-software-engineer-test-measurement-systems](https://jobs.smartrecruiters.com/BoschGroup/744000168491509-senior-software-engineer-test-measurement-systems)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca
+- **Tags:** information-technology-and-services, information-technology
+- **Status:** scraped
+
+### Hardware Series Project Leader
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000168469689-hardware-series-project-leader](https://jobs.smartrecruiters.com/BoschGroup/744000168469689-hardware-series-project-leader)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca
+- **Tags:** automotive, engineering
+- **Status:** scraped
+
+### SAP Plan to Produce Consultant
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000168256059-sap-plan-to-produce-consultant](https://jobs.smartrecruiters.com/BoschGroup/744000168256059-sap-plan-to-produce-consultant)
+- **Work Mode:** remote
+- **Location:** Timișoara
+- **Tags:** information-technology-and-services, consulting
+- **Status:** scraped
+
+### SAP Intralogistics to Demand Functional Consultant
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000168252865-sap-intralogistics-to-demand-functional-consultant](https://jobs.smartrecruiters.com/BoschGroup/744000168252865-sap-intralogistics-to-demand-functional-consultant)
 - **Work Mode:** remote
 - **Location:** Timișoara
 - **Tags:** information-technology-and-services, consulting
@@ -176,14 +216,6 @@ _Generated: 2026-12-21T14:45:12.837Z_
 - **Tags:** automotive, manufacturing
 - **Status:** scraped
 
-### Working Student - Data Integration Analyst
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165189311-working-student-data-integration-analyst](https://jobs.smartrecruiters.com/BoschGroup/744000165189311-working-student-data-integration-analyst)
-- **Work Mode:** on-site
-- **Location:** Timișoara
-- **Tags:** financial-services, training
-- **Status:** scraped
-
 ### Data Engineer
 
 - **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000165000670-data-engineer](https://jobs.smartrecruiters.com/BoschGroup/744000165000670-data-engineer)
@@ -296,14 +328,6 @@ _Generated: 2026-12-21T14:45:12.837Z_
 - **Tags:** automotive, finance
 - **Status:** scraped
 
-### Working Student - Manufacturing Operations
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000162475139-working-student-manufacturing-operations](https://jobs.smartrecruiters.com/BoschGroup/744000162475139-working-student-manufacturing-operations)
-- **Work Mode:** on-site
-- **Location:** România
-- **Tags:** automotive, production
-- **Status:** scraped
-
 ### Data Engineer
 
 - **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000162031789-data-engineer](https://jobs.smartrecruiters.com/BoschGroup/744000162031789-data-engineer)
@@ -318,14 +342,6 @@ _Generated: 2026-12-21T14:45:12.837Z_
 - **Work Mode:** hybrid
 - **Location:** Timișoara
 - **Tags:** computer-software, engineering
-- **Status:** scraped
-
-### Working Student - Accounts Receivable 
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000162025499-working-student-accounts-receivable](https://jobs.smartrecruiters.com/BoschGroup/744000162025499-working-student-accounts-receivable)
-- **Work Mode:** hybrid
-- **Location:** Timișoara
-- **Tags:** financial-services, accounting/auditing
 - **Status:** scraped
 
 ### Working Student -  S/4 Master Data Rollouts
@@ -384,28 +400,12 @@ _Generated: 2026-12-21T14:45:12.837Z_
 - **Tags:** automotive, quality-assurance
 - **Status:** scraped
 
-### SAP O2C Functional Consultant
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000160543114-sap-o2c-functional-consultant](https://jobs.smartrecruiters.com/BoschGroup/744000160543114-sap-o2c-functional-consultant)
-- **Work Mode:** remote
-- **Location:** Timișoara
-- **Tags:** information-technology-and-services, consulting
-- **Status:** scraped
-
 ### Manufacturing Technician 
 
 - **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000160151731-manufacturing-technician](https://jobs.smartrecruiters.com/BoschGroup/744000160151731-manufacturing-technician)
 - **Work Mode:** on-site
 - **Location:** România
 - **Tags:** automotive, manufacturing
-- **Status:** scraped
-
-### Working Student - Accounts Receivable with German
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000160152929-working-student-accounts-receivable-with-german](https://jobs.smartrecruiters.com/BoschGroup/744000160152929-working-student-accounts-receivable-with-german)
-- **Work Mode:** hybrid
-- **Location:** Timișoara
-- **Tags:** financial-services, accounting/auditing
 - **Status:** scraped
 
 ### Working Student - Accounts Payable
@@ -446,22 +446,6 @@ _Generated: 2026-12-21T14:45:12.837Z_
 - **Work Mode:** hybrid
 - **Location:** Timișoara
 - **Tags:** financial-services, purchasing
-- **Status:** scraped
-
-### Order Management Analyst with Spanish
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000158681766-order-management-analyst-with-spanish](https://jobs.smartrecruiters.com/BoschGroup/744000158681766-order-management-analyst-with-spanish)
-- **Work Mode:** hybrid
-- **Location:** Timișoara
-- **Tags:** information-technology-and-services, business-development
-- **Status:** scraped
-
-### Working Student - Customer Master Data
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000158682259-working-student-customer-master-data](https://jobs.smartrecruiters.com/BoschGroup/744000158682259-working-student-customer-master-data)
-- **Work Mode:** hybrid
-- **Location:** Timișoara
-- **Tags:** financial-services, business-development
 - **Status:** scraped
 
 ### Business Analyst in Controlling Area
