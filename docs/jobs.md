@@ -7,14 +7,38 @@
 | CIF | 5541546 |
 | Brand | Robert Bosch |
 | Status | activ |
-| Location | București |
+| Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR  HORIA MĂCELARIU, NR.30-34 |
 | Website | [https://www.bosch.ro](https://www.bosch.ro) |
 | Careers | [https://jobs.smartrecruiters.com/BoschGroup](https://jobs.smartrecruiters.com/BoschGroup) |
-| Last Scraped | 2026-12-22 |
+| Last Scraped | 2026-12-23 |
 
 ## Current Job Listings (81)
 
-_Generated: 2026-12-22T13:46:07.904Z_
+_Generated: 2026-12-23T13:27:53.094Z_
+
+### SAP Intralogistics to Demand (I2D) Functional Consultant
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000168736379-sap-intralogistics-to-demand-i2d-functional-consultant](https://jobs.smartrecruiters.com/BoschGroup/744000168736379-sap-intralogistics-to-demand-i2d-functional-consultant)
+- **Work Mode:** remote
+- **Location:** Timișoara
+- **Tags:** information-technology-and-services, consulting
+- **Status:** scraped
+
+### Working Student - Design & Communication
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000168697379-working-student-design-communication](https://jobs.smartrecruiters.com/BoschGroup/744000168697379-working-student-design-communication)
+- **Work Mode:** on-site
+- **Location:** Timișoara
+- **Tags:** financial-services, design
+- **Status:** scraped
+
+### Senior Data Engineer for Connected Services
+
+- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000168530880-senior-data-engineer-for-connected-services](https://jobs.smartrecruiters.com/BoschGroup/744000168530880-senior-data-engineer-for-connected-services)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca
+- **Tags:** automotive, information-technology
+- **Status:** scraped
 
 ###  Team Leader 
 
@@ -22,14 +46,6 @@ _Generated: 2026-12-22T13:46:07.904Z_
 - **Work Mode:** hybrid
 - **Location:** Timișoara
 - **Tags:** information-technology-and-services, management
-- **Status:** scraped
-
-### Working Student - Design & Communication
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000168506840-working-student-design-communication](https://jobs.smartrecruiters.com/BoschGroup/744000168506840-working-student-design-communication)
-- **Work Mode:** on-site
-- **Location:** Timișoara
-- **Tags:** financial-services, design
 - **Status:** scraped
 
 ### Senior Software Engineer – Test & Measurement Systems
@@ -416,14 +432,6 @@ _Generated: 2026-12-22T13:46:07.904Z_
 - **Tags:** financial-services, accounting/auditing
 - **Status:** scraped
 
-### Project Manager Officer
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000159581609-project-manager-officer](https://jobs.smartrecruiters.com/BoschGroup/744000159581609-project-manager-officer)
-- **Work Mode:** on-site
-- **Location:** România
-- **Tags:** automotive, manufacturing
-- **Status:** scraped
-
 ### Mechanical Designer
 
 - **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000159470879-mechanical-designer](https://jobs.smartrecruiters.com/BoschGroup/744000159470879-mechanical-designer)
@@ -526,14 +534,6 @@ _Generated: 2026-12-22T13:46:07.904Z_
 - **Work Mode:** on-site
 - **Location:** România
 - **Tags:** mechanical-industrial-engineering, production
-- **Status:** scraped
-
-### Senior Data Engineer for Connected Services
-
-- **URL:** [https://jobs.smartrecruiters.com/BoschGroup/744000154661343-senior-data-engineer-for-connected-services](https://jobs.smartrecruiters.com/BoschGroup/744000154661343-senior-data-engineer-for-connected-services)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca
-- **Tags:** automotive, information-technology
 - **Status:** scraped
 
 ### Working Student Spare Parts Planning
